@@ -196,4 +196,6 @@ async def send_message_stream(conversation_id: str, request: SendMessageRequest)
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     uvicorn.run(app, host="0.0.0.0", port=8001)
